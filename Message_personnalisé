@@ -1,0 +1,7 @@
+#message personnalisé
+
+print("Salut!,je me nomme ALLYN Dédé Carmel.")
+print("Je suis étudiante en première annéé en informatique et système à l'ENP(Ecole Nationale Polytechnique de Lomé).")
+print("Je viens de commencer Python.J'ai écrit mes premiers codes et je suis vraiment fascinée par cela.")
+print("Je suis vraiment curieuse de la suite de cette belle aventure!!!!")
+

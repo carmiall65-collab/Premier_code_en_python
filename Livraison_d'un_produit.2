@@ -1,0 +1,16 @@
+nom = input("Nom du produit:")
+prix = int(input("Prix du produit:"))
+quantité = float(input("Quantité achetée:"))
+total = prix * quantité
+print(f"le total vaut {total} FCFA ")
+if total >= 2000:
+  print("Livraison gratuite") 
+elif total <= 2000:
+  prix_livraison = (total*5)//100 
+  print(f"Tarif de livraison:{prix_livraison} FCFA")
+
+if total > 20000:
+   remise = (total*10)//100
+   prix_à_payer = total - remise
+   print(f"Prix total avec remise de 10% :{prix_à_payer} FCFA")
+  
